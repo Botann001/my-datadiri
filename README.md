@@ -6,7 +6,7 @@ Interactive Persona-style web portfolio (Persona-style interactive web portfolio
 
 - Profile & About Botan
 - Programming & Web Skills (PHP, Python, Java, HTML, Hardware Exploration)
-- Featured Projects (BoWeather, Project Bucin, Velvet Task, Pomodoro Palace, Kord)
+- Featured Projects (BoWeather, Project Bucin, Velvet Task, Pomodoro Palace, Kord, Brutal Downloader, Gaming Vault)
 - Contact (Email, GitHub, Instagram, & Message Form)
 
 ## Running Locally

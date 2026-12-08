@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="brutalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="55%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#ff5722"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#101010"/>
+
+  <!-- Neo-Brutalist diagonal Persona cuts -->
+  <path d="M-80 540L820-80h480L440 730z" fill="url(#brutalGrad)"/>
+  <path d="M720-30h520v140L510 675H90z" fill="#ff5722" opacity=".32"/>
+  <path d="M310 710L970 50h85L395 710z" fill="#ffe600" opacity=".25"/>
+  <path d="M440 715L1080 75h35L475 715z" fill="#ff5722" opacity=".85"/>
+
+  <!-- Neo-Brutalist Square Emblem (hard offset cyber yellow shadow + thick white border) -->
+  <g transform="translate(915, 115)">
+    <rect x="14" y="14" width="136" height="136" fill="#ffe600"/>
+    <rect x="0" y="0" width="136" height="136" fill="#101010" stroke="#ffffff" stroke-width="6"/>
+    <!-- Bold download arrow + lightning accent -->
+    <path d="M68 26v54m-24-22 24 24 24-24" fill="none" stroke="#ff5722" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="34" y="96" width="68" height="12" fill="#ffe600"/>
+    <polygon points="104,20 92,42 104,42 96,60 116,36 104,36" fill="#ffe600"/>
+  </g>
+
+  <!-- Typography -->
+  <g fill="#fff" font-family="Arial Black,Impact,sans-serif">
+    <text x="70" y="125" font-size="28" letter-spacing="6">NEO-BRUTALISM DOWNLOADER</text>
+    <text x="70" y="255" font-size="70">BRUTAL DOWNLOADER</text>
+    <text x="74" y="325" font-size="28" letter-spacing="4" fill="#FFE600">TIKTOK · INSTAGRAM · YOUTUBE</text>
+  </g>
+  <rect x="72" y="375" width="520" height="8" fill="#FFE600"/>
+  <text x="72" y="440" fill="#fff" font-size="25" font-family="Arial,sans-serif">Kotlin · Python · Android &amp; Desktop · Neo-Brutalism UI</text>
+
+  <!-- Action arrow badge -->
+  <circle cx="1030" cy="505" r="105" fill="#fff"/>
+  <path d="M985 505h96m-35-35 35 35-35 35" fill="none" stroke="#0b0b0d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

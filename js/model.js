@@ -59,6 +59,26 @@ const Model = {
       img: "assets/projects/kord.svg",
       desc: "Modern music player for Android & Desktop built with Kotlin, Jetpack Compose, Media3 ExoPlayer, Electron, and Jamendo API streaming.",
     },
+    {
+      title: "BRUTAL DOWNLOADER",
+      tag: "Media App",
+      color: "#ffe600",
+      live: true,
+      url: "https://github.com/Botann001/BrutalDownloader",
+      cta: "View on GitHub →",
+      img: "assets/projects/brutal-downloader.svg",
+      desc: "Neo-Brutalist all-in-one media downloader for Android & Desktop supporting TikTok, Instagram, and YouTube videos, carousels, and audio.",
+    },
+    {
+      title: "GAMING VAULT",
+      tag: "Gaming Web",
+      color: "#ffd400",
+      live: true,
+      url: "https://botann001.github.io/my-game-portofolio/",
+      cta: "Open Vault →",
+      img: "assets/projects/gaming-vault.svg",
+      desc: "Persona 5-styled interactive gaming portfolio showcasing profiles, stats, and highlights from Valorant, Mobile Legends, Wuthering Waves, and Roblox.",
+    },
   ],
 
   langColors: {
